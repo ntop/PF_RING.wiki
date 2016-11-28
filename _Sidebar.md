@@ -1,6 +1,6 @@
-* [Packages Installation](https://github.com/ntop/PF_RING/blob/dev/doc/README.apt_rpm_packages)
+* [Packages Installation](https://github.com/ntop/PF_RING/blob/dev/doc/README.apt_rpm_packages.md)
 * [RSS](https://github.com/ntop/PF_RING/blob/dev/doc/README.RSS.md)
-* [Hugepages Support](https://github.com/ntop/PF_RING/blob/dev/doc/README.hugepages)
+* [Hugepages Support](https://github.com/ntop/PF_RING/blob/dev/doc/README.hugepages.md)
 * Userspace Modules
     * [PF_RING ZC](https://github.com/ntop/PF_RING/blob/dev/doc/README.ZC.md)
     * [Accolade](https://github.com/ntop/PF_RING/blob/dev/doc/README.accolade.md)
