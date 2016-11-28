@@ -1,8 +1,6 @@
 PF_RING User's Guide
 * [Vanilla PF_RING](https://github.com/ntop/PF_RING/blob/dev/doc/README.vanilla.md)
 * [Packages Installation](https://github.com/ntop/PF_RING/blob/dev/doc/README.apt_rpm_packages.md)
-* [RSS](https://github.com/ntop/PF_RING/blob/dev/doc/README.RSS.md)
-* [Hugepages Support](https://github.com/ntop/PF_RING/blob/dev/doc/README.hugepages.md)
 * Drivers/Modules
     * [PF_RING ZC](https://github.com/ntop/PF_RING/blob/dev/doc/README.ZC.md)
     * [Accolade](https://github.com/ntop/PF_RING/blob/dev/doc/README.accolade.md)
@@ -19,5 +17,7 @@ PF_RING User's Guide
     * [Bro](https://github.com/ntop/PF_RING/blob/dev/doc/README.bro.md)
     * [Suricata](https://github.com/ntop/PF_RING/blob/dev/doc/README.suricata.md)
 * Misc
+    * [RSS](https://github.com/ntop/PF_RING/blob/dev/doc/README.RSS.md)
+    * [Hugepages](https://github.com/ntop/PF_RING/blob/dev/doc/README.hugepages.md)
     * [DNA to ZC Migration](https://github.com/ntop/PF_RING/blob/dev/doc/README.DNA_to_ZC.md)
 * [API Documentation](http://www.ntop.org/pfring_api/files.html)
