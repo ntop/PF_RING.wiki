@@ -1,6 +1,7 @@
 PF_RING User's Guide
 * [Vanilla PF_RING](https://github.com/ntop/PF_RING/blob/dev/doc/README.vanilla.md)
 * [PF_RING ZC](https://github.com/ntop/PF_RING/blob/dev/doc/README.ZC.md)
+* [Source Code Compilation/Installation](https://github.com/ntop/PF_RING/blob/dev/doc/README.install.md)
 * [Packages Installation](https://github.com/ntop/PF_RING/blob/dev/doc/README.apt_rpm_packages.md)
 * Drivers/Modules
     * [Accolade](https://github.com/ntop/PF_RING/blob/dev/doc/README.accolade.md)
