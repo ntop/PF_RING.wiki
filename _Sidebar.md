@@ -7,6 +7,7 @@ PF_RING User's Guide
     * [Accolade](https://github.com/ntop/PF_RING/blob/dev/doc/README.accolade.md)
     * [Endace DAG](https://github.com/ntop/PF_RING/blob/dev/doc/README.dag.md)
     * [Exablaze](https://github.com/ntop/PF_RING/blob/dev/doc/README.exablaze.md)
+    * [Fiberblaze](https://github.com/ntop/PF_RING/blob/dev/doc/README.fiberblaze.md)
     * [Myricom](https://github.com/ntop/PF_RING/blob/dev/doc/README.myricom.md)
     * [Napatech](https://github.com/ntop/PF_RING/blob/dev/doc/README.napatech.md)
     * [Stack](https://github.com/ntop/PF_RING/blob/dev/doc/README.stack.md)
