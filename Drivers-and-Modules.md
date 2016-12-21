@@ -14,7 +14,7 @@ This table below helps you understanding what you can expect when using a given 
 | Hardware Port Merge            |    No    |   No   |     No   |     Yes    |         No       |    Yes   |   Yes   |    Yes   |
 | Hardware Timestamps            |   Yes    |  Yes   |    Yes   |     Yes    |         No       |     No   |   Yes   |    Yes   |
 | Pcap Chunk Mode Support (*)    |    No    |   No   |     No   |     Yes    |         No       |     No   | Partial |    Yes   |
-| Optimized for nProbe Pro/Cento |   Yes    |  Yes   |    Yes   |     Yes    |        Yes       |    Yes   |   Yes   |    Yes   |
+| Optimized for nProbe |   Yes    |  Yes   |    Yes   |     Yes    |        Yes       |    Yes   |   Yes   |    Yes   |
 | n2disk 1 x 10Gbit Line Rate    |   Yes    |  Yes   |     No   |     Yes    |        Yes       |    Yes   |   Yes   |    Yes   |
 | n2disk 2 x 10Gbit Line Rate    |    No    |   No   |     No   |     Yes    |         No       |     No   |   Yes   |    Yes   |
 
