@@ -4,4 +4,4 @@ PF_RING is a high speed packet capture library that turns a commodity PC into an
 
 Read more about [Vanilla PF_RING](https://github.com/ntop/PF_RING/blob/dev/doc/README.vanilla.md) and [PF_RING ZC](https://github.com/ntop/PF_RING/blob/dev/doc/README.ZC.md).
 
-For a comparison of NICs supported by PF_RING, you can read more [here](NICS)
+For a comparison of NICs supported by PF_RING, you can read more [here](NICs)
