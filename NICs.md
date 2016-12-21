@@ -2,16 +2,16 @@
 
 Below you can find a comparison of NIC features supported by PF_RING (i.e. the NIC might support further features that PF_RING does not support). This to help you understanding what you can expect when using a given NIC with PF_RING. ntop **does not** endorse any manufacturer, so this page is designed to help the reader to select the best NIC/PF_RING comparison for its needs. 
 
-|  | Accolade | Endace | Exablaze | Fiberblaze | Intel X500/X700 Series | Intel RRC | Myricom | Napatech |
-| -- | -- | -- | -- | -- | -- | -- | -- | -- |
-| Max Port Speed (Gbit) | 100 | 10 | 40 | 100 | 40 | 100 | 10 | 100 |
-| Hardware Filtering | No | No | Yes | Yes | No | Yes | No | Yes |
-| Hardware Port Merge | No | No | No | Yes | No | Yes | Yes | Yes |
-| Hardware Timestamps | Yes | Yes | Yes | Yes | No | No | Yes | Yes |
-| Pcap Chunk Mode Support (*) | No | No | No | Yes | No | No | Partial | Yes |
-| Optimized for nProbe Pro/Cento | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
-| n2disk 1 x 10Gbit Line Rate | Yes | Yes | No | Yes | Yes | Yes | Yes | Yes |
-| n2disk 2 x 10Gbit Line Rate | No | No | No | Yes | No | No | Yes | Yes |
+|                                | Accolade | Endace | Exablaze | Fiberblaze | Intel X500/X700 | Intel RRC | Myricom | Napatech |
+| ------------------------------ | -------- | ------ | -------- | ---------- | --------------- | --------- | ------- | -------- |
+| Max Port Speed (Gbit)          |   100    |   10   |     40   |     100    |         40       |    100   |    10   |    100   |
+| Hardware Filtering             |    No    |   No   |    Yes   |     Yes    |         No       |    Yes   |    No   |    Yes   |
+| Hardware Port Merge            |    No    |   No   |     No   |     Yes    |         No       |    Yes   |   Yes   |    Yes   |
+| Hardware Timestamps            |   Yes    |  Yes   |    Yes   |     Yes    |         No       |     No   |   Yes   |    Yes   |
+| Pcap Chunk Mode Support (*)    |    No    |   No   |     No   |     Yes    |         No       |     No   | Partial |    Yes   |
+| Optimized for nProbe Pro/Cento |   Yes    |  Yes   |    Yes   |     Yes    |        Yes       |    Yes   |   Yes   |    Yes   |
+| n2disk 1 x 10Gbit Line Rate    |   Yes    |  Yes   |     No   |     Yes    |        Yes       |    Yes   |   Yes   |    Yes   |
+| n2disk 2 x 10Gbit Line Rate    |    No    |   No   |     No   |     Yes    |         No       |     No   |   Yes   |    Yes   |
 
 Note:
 * Pcap chunk mode allows the NIC to deliver many packets in one block to the application, instead of packet-by-packet. Thanks to chunk mode, the application (in particular n2disk) can significantly reduce the CPU load when dumping packets to disk. Please note that in case of index creation while dumping packets, n2disk still needs to iterate packets; even in this case chunk mode can help as it is usually more efficient than packet mode. Myricom does not support from the PF_RING API a 'pure' chunk mode, but the performance of packet-mode with this NIC is comparable to chunk mode.
