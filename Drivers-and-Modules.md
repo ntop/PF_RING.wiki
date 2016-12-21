@@ -1,6 +1,10 @@
+This section contains a description for all the modules and drivers currently available in PF_RING.
+
+Below you can find a comparison of NIC features supported by PF_RING. 
+
 # PF_RING Supported NICs Comparison
 
-Below you can find a comparison of NIC features supported by PF_RING (i.e. the NIC might support further features that PF_RING does not support). This to help you understanding what you can expect when using a given NIC with PF_RING. ntop **does not** endorse any manufacturer, so this page is designed to help the reader to select the best NIC/PF_RING comparison for its needs. 
+This table below helps you understanding what you can expect when using a given NIC with PF_RING. ntop **does not** endorse any manufacturer, so this page is designed to help the reader to select the best NIC/PF_RING comparison for its needs. 
 
 |                                | Accolade | Endace | Exablaze | Fiberblaze | Intel X500/X700 | Intel RRC | Myricom | Napatech |
 | ------------------------------ | -------- | ------ | -------- | ---------- | --------------- | --------- | ------- | -------- |
