@@ -9,6 +9,7 @@ This table below helps you understanding what you can expect when using a given 
 |                                | Accolade | Endace | Exablaze | Fiberblaze | Intel X500/X700 | Intel RRC | Myricom | Napatech |
 | ------------------------------ | -------- | ------ | -------- | ---------- | --------------- | --------- | ------- | -------- |
 | Max Port Speed (Gbit)          |   100    |   10   |     40   |     100    |         40       |    100   |    10   |    100   |
+| Ob-board Memory          |   Yes    |   Yes   |     No   |     Yes    |         No       |    No   |    No   |    Yes   |
 | Hardware Filtering             |    No    |   No   |    Yes   |     Yes    |         No       |    Yes   |    No   |    Yes   |
 | Hardware Port Merge            |    No    |   No   |     No   |     Yes    |         No       |    Yes   |   Yes   |    Yes   |
 | Hardware Timestamps            |   Yes    |  Yes   |    Yes   |     Yes    |         No       |     No   |   Yes   |    Yes   |
