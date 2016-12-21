@@ -3,7 +3,7 @@ PF_RING User's Guide
 * [PF_RING ZC](https://github.com/ntop/PF_RING/blob/dev/doc/README.ZC.md)
 * [Source Code Compilation/Installation](https://github.com/ntop/PF_RING/blob/dev/doc/README.install.md)
 * [Packages Installation](https://github.com/ntop/PF_RING/blob/dev/doc/README.apt_rpm_packages.md)
-* [Drivers/Modules](NICs.md)
+* [Drivers/Modules](https://github.com/ntop/PF_RING/wiki/NICs)
     * [Accolade](https://github.com/ntop/PF_RING/blob/dev/doc/README.accolade.md)
     * [Endace DAG](https://github.com/ntop/PF_RING/blob/dev/doc/README.dag.md)
     * [Exablaze](https://github.com/ntop/PF_RING/blob/dev/doc/README.exablaze.md)
