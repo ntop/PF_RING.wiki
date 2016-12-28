@@ -12,6 +12,8 @@ PF_RING User's Guide
     * [Napatech](https://github.com/ntop/PF_RING/blob/dev/doc/README.napatech.md)
     * [Stack](https://github.com/ntop/PF_RING/blob/dev/doc/README.stack.md)
     * [Timeline](https://github.com/ntop/PF_RING/blob/dev/doc/README.timeline.md)
+* [nBPF](https://github.com/ntop/PF_RING/blob/dev/userland/nbpf/README.md)
+    * [FM10K](https://github.com/ntop/PF_RING/blob/dev/userland/nbpf/README.fm10k.md)
 * VM Support
     * [PCI Passthrough](https://github.com/ntop/PF_RING/blob/dev/doc/README.virsh_hostdev.md)
     * [ZC on QEMU/KVM](https://github.com/ntop/PF_RING/blob/dev/doc/README.kvm_zc.md)
