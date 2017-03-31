@@ -20,6 +20,7 @@ PF_RING User's Guide
 * 3rd Party Integration
     * [Bro](https://github.com/ntop/PF_RING/blob/dev/doc/README.bro.md)
     * [Suricata](https://github.com/ntop/PF_RING/blob/dev/doc/README.suricata.md)
+    * [Wireshark](https://github.com/ntop/PF_RING/blob/dev/userland/wireshark/extcap/README.md)
 * Misc
     * [RSS](https://github.com/ntop/PF_RING/blob/dev/doc/README.RSS.md)
     * [Hugepages](https://github.com/ntop/PF_RING/blob/dev/doc/README.hugepages.md)
