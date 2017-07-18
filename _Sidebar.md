@@ -18,7 +18,8 @@ PF_RING User's Guide
     * [PCI Passthrough](https://github.com/ntop/PF_RING/blob/dev/doc/README.virsh_hostdev.md)
     * [ZC on QEMU/KVM](https://github.com/ntop/PF_RING/blob/dev/doc/README.kvm_zc.md)
 * 3rd Party Integration
-    * [Bro](https://github.com/ntop/PF_RING/blob/dev/doc/README.bro.md)
+    * [Bro-Pcap](https://github.com/ntop/PF_RING/blob/dev/doc/README.bro.md)
+    * [Bro-PF_RING](https://github.com/ntop/bro-pf_ring/blob/master/README.md)
     * [Suricata](https://github.com/ntop/PF_RING/blob/dev/doc/README.suricata.md)
     * [Wireshark](https://github.com/ntop/PF_RING/blob/dev/userland/wireshark/extcap/README.md)
 * Misc
