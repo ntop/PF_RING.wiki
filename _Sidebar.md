@@ -27,6 +27,6 @@ PF_RING User's Guide
     * [RSS](https://github.com/ntop/PF_RING/blob/dev/doc/README.RSS.md)
     * [Hugepages](https://github.com/ntop/PF_RING/blob/dev/doc/README.hugepages.md)
     * [Docker](https://github.com/ntop/PF_RING/blob/dev/doc/README.docker.md)
-    * [AMD](https://github.com/ntop/PF_RING/blob/dev/doc/README.AMD.md)
+    * [AMD Processors](https://github.com/ntop/PF_RING/blob/dev/doc/README.AMD.md)
     * [DNA to ZC Migration](https://github.com/ntop/PF_RING/blob/dev/doc/README.DNA_to_ZC.md)
 * [API Documentation](http://www.ntop.org/pfring_api/files.html)
