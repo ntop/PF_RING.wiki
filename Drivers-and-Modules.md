@@ -6,7 +6,7 @@ Below you can find a comparison of NIC features supported by PF_RING.
 
 This table below helps you understanding what you can expect when using a given NIC with PF_RING. ntop **does not** endorse any manufacturer (adapters are listed in alphabetical order), so this page is designed to help the reader to select the best NIC/PF_RING comparison for its needs. 
 
-|                                | Accolade | Endace | Exablaze | Fiberblaze | Intel X500/X700 | Intel RRC | Myricom | Napatech |
+|                                | Accolade | Endace | Exablaze | Fiberblaze | Intel X500 X700 | Intel RRC | Myricom | Napatech |
 | ------------------------------ | -------- | ------ | -------- | ---------- | --------------- | --------- | ------- | -------- |
 | Max Port Speed (Gbit)          |   100    |   10   |     40   |     100    |         40       |    100   |    10   |    100   |
 | On-board Memory (*)         |   Yes    |   Yes   |     No   |     Yes    |         No       |    No   |    No   |    Yes   |
